@@ -33,8 +33,8 @@ Project ini dibangun menggunakan teknologi berikut:
 ## 📡 Endpoint API
 | Method | Endpoint | Fungsi | Auth |
 |--------|----------|--------|------|
-| POST | `/users/register` | Registrasi user baru | ❌ |
-| POST | `/auth/login` | Login dan mendapatkan token | ❌ |
+| POST | `/users/register` | Registrasi user baru | ✅ |
+| POST | `/auth/login` | Login dan mendapatkan token | ✅ |
 | GET | `/users` | Melihat semua user | ✅ |
 | GET | `/books` | Melihat semua buku | ✅ |
 | POST | `/books` | Menambah buku baru | ✅ |
@@ -54,85 +54,4 @@ Project ini dibangun menggunakan teknologi berikut:
 | 404 Not Found | Endpoint atau data tidak ditemukan |
 | 422 Unprocessable Entity | Validasi data gagal |
 | 500 Internal Server Error | Error pada server |
----
-## 📝 Contoh Request JSON
-### 📌 Register User
-```json
-{
-  "username": "diani",
-  "password": "123456"
-}
-
-📌 Login
-
-{
-  "username": "diani",
-  "password": "123456"
-}
-
-📌 Tambah Buku
-
-{
-  "judul": "Hujan",
-  "penulis": "Tere Liye",
-  "tahun": 2016
-}
-
-📌 Peminjaman Buku
-
-{
-  "judul_buku": "Hujan",
-  "tanggal_pinjam": "21 Apr 2026",
-  "user_id": 1
-}
-
-⸻
-
-▶️ Cara Menjalankan Project
-
-1️⃣ Clone Repository
-
-git clone https://github.com/username/api-perpustakaan.git
-cd api-perpustakaan
-
-2️⃣ Install Dependency
-
-pip install -r requirements.txt
-
-3️⃣ Jalankan Server
-
-uvicorn main:app --reload
-
-4️⃣ Buka Dokumentasi API
-
-http://127.0.0.1:8000/docs
-
-⸻
-
-🧪 Testing Menggunakan Postman
-
-1. Buka Postman
-2. Import collection atau masukkan endpoint manual
-3. Login untuk mendapatkan token
-4. Tambahkan token ke tab Authorization
-5. Test endpoint CRUD dan transaksi peminjaman
-
-⸻
-
-👨‍💻 Kontributor
-
-Project ini dikembangkan oleh Diani Annisah sebagai bagian dari tugas praktikum Sistem Informasi Universitas Hasanuddin.
-
-⸻
-
-⭐ Catatan
-
-Project ini dapat dikembangkan lebih lanjut dengan fitur:
-
-* Upload cover buku
-* Role Admin & User
-* Riwayat pengembalian
-* Denda keterlambatan
-* Dashboard statistik
-* Integrasi frontend Android / Web
 
